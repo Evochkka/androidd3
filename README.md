@@ -11,8 +11,8 @@
 всё.
 
 ## Скриншоты
-![List](screenshots/list.png)
-![Detail](screenshots/detail.png)
-![Favourites](screenshots/favourites.png)
-![Loading](screenshots/loading.png)
-![Error](screenshots/error.png)
+![List](screenshots/list.jpg)
+![Detail](screenshots/detail.jpg)
+![Favourites](screenshots/favourites.jpg)
+![Loading](screenshots/loading.jpg)
+![Error](screenshots/error.jpg)
