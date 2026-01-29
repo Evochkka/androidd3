@@ -10,3 +10,9 @@
 ## Что есть
 всё.
 
+## Скриншоты
+![List](screenshots/list.jpg)
+![Detail](screenshots/detail.jpg)
+![Favourites](screenshots/favourites.jpg)
+![Loading](screenshots/loading.jpg)
+![Error](screenshots/error.jpg)
